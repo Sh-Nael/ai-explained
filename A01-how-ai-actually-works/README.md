@@ -8,7 +8,7 @@ Nothing to install. You only need a Google account. Click, wait for the page, an
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sh-Nael/ai-explained/blob/main/A01-how-ai-actually-works/lab.ipynb)
 
-Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub. It's a normal Jupyter notebook, so if you already use Jupyter or VS Code, download `lab.ipynb` and open it there.
+The first time you use Google Colab, Google asks you to accept its terms. Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub. It's a normal Jupyter notebook, so if you already use Jupyter or VS Code, download `lab.ipynb` and open it there.
 
 ## Run it on your own computer
 

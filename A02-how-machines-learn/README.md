@@ -13,7 +13,7 @@ Nothing to install. You only need a Google account. Click, wait for the page, an
 
 They're normal Jupyter notebooks, so if you already use Jupyter or VS Code, download the two `.ipynb` files and open them there.
 
-Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub.
+The first time you use Google Colab, Google asks you to accept its terms. Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub.
 
 ## Run them on your own computer
 
