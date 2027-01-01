@@ -29,14 +29,14 @@ Then start any program:
 python 1_rule.py
 ```
 
-On Linux and macOS the command may be `python3` instead of `python`. Keep all files in the same folder: every program except `9_reward.py` loads its pictures through `data.py`.
+On Linux and macOS the command may be `python3` instead of `python`. Keep all files in the same folder: every program except `2_line.py` and `9_reward.py` loads its pictures through `data.py`.
 
 ## What each one does
 
 | Program | What it shows | Method | Output |
 |---|---|---|---|
 | `1_rule.py` | A rule written by hand: little ink in the middle means zero | no learning | `zeros found: 49 of 54`, `false alarms: 10` |
-| `2_line.py` | Guessing a number: how dark is a hidden pixel? | linear regression | `one neighbor: off by 4.1 of 16` down to `all others: off by 2.4 of 16` |
+| `2_line.py` | Guessing a number: what should an apartment cost, if you know what three friends pay? | linear regression | `rent for 50: 1033` |
 | `3_remember.py` | Learning by remembering: find the closest known picture | nearest neighbor | `right: 531 of 540` |
 | `4_adjust.py` | Learning by adjusting 650 numbers: guess, compare, correct | logistic regression | `right: 525 of 540` |
 | `5_svm.py` | The widest street between two groups, and the few pictures that hold it | support vector machine | `held by 16 of 251 pictures`, `linear right: 532 of 540`, `rbf right: 533 of 540` |
