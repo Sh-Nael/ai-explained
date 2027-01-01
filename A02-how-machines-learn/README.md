@@ -11,6 +11,8 @@ Nothing to install. You only need a Google account. Click, wait for the page, an
 | **Part 1**, learning from examples (programs 1 to 6) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sh-Nael/ai-explained/blob/main/A02-how-machines-learn/lab_part_1.ipynb) |
 | **Part 2**, trust, and learning without answers (programs 7 to 10) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sh-Nael/ai-explained/blob/main/A02-how-machines-learn/lab_part_2.ipynb) |
 
+They're normal Jupyter notebooks, so if you already use Jupyter or VS Code, download the two `.ipynb` files and open them there.
+
 Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub.
 
 ## Run them on your own computer
