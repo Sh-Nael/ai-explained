@@ -1,6 +1,6 @@
 # How Machines Learn
 
-Six small programs from episode 2 of **AI, Explained**. They teach a machine to read handwritten digits, test it on pictures it has never seen, sort pictures without any labels, and find a way through a maze by trying.
+Ten small programs from episode 2 of **AI, Explained**. They teach a machine to read handwritten digits in several ways, test it on pictures it has never seen, sort pictures without any labels, find a way through a maze by trying, and let seven methods take the same exam.
 
 ## Run them
 
@@ -16,26 +16,30 @@ Then start any program:
 python 1_rule.py
 ```
 
-On Linux and macOS the command may be `python3` instead of `python`. Keep all files in the same folder: programs 1 to 5 load their pictures through `data.py`.
+On Linux and macOS the command may be `python3` instead of `python`. Keep all files in the same folder: every program except `9_reward.py` loads its pictures through `data.py`.
 
 ## What each one does
 
-| Program | What it shows | Output |
-|---|---|---|
-| `1_rule.py` | A rule written by hand: little ink in the middle means zero | `zeros found: 49 of 54`, `false alarms: 10` |
-| `2_remember.py` | Learning by remembering: find the closest known picture | `right: 531 of 540` |
-| `3_adjust.py` | Learning by adjusting 650 numbers: guess, compare, correct | `right: 525 of 540` |
-| `4_exam.py` | Learned by heart or understood? Known pictures against new ones | `15 known 100% new 84%` (last line) |
-| `5_groups.py` | Finding groups without any labels | `finished after 17 steps` |
-| `6_reward.py` | Learning by trying, with a small prize nearby and a big one far away | `attempt 1000 prize 10 steps 10` (last line) |
+| Program | What it shows | Method | Output |
+|---|---|---|---|
+| `1_rule.py` | A rule written by hand: little ink in the middle means zero | no learning | `zeros found: 49 of 54`, `false alarms: 10` |
+| `2_line.py` | Guessing a number: how dark is a hidden pixel? | linear regression | `one neighbor: off by 4.1 of 16` down to `all others: off by 2.4 of 16` |
+| `3_remember.py` | Learning by remembering: find the closest known picture | nearest neighbor | `right: 531 of 540` |
+| `4_adjust.py` | Learning by adjusting 650 numbers: guess, compare, correct | logistic regression | `right: 525 of 540` |
+| `5_svm.py` | The widest street between two groups, and the few pictures that hold it | support vector machine | `held by 16 of 251 pictures`, `linear right: 532 of 540`, `rbf right: 533 of 540` |
+| `6_exam.py` | Learned by heart or understood? Known pictures against new ones | decision tree | `15 known 100% new 84%` (last line) |
+| `7_groups.py` | Finding groups without any labels | k-means | `finished after 17 steps` and the ten group sizes |
+| `8_pca.py` | Squeezing 64 numbers into a few | principal component analysis (PCA) | `10 numbers: keeps 74%, right: 526` |
+| `9_reward.py` | Learning by trying, with a small prize nearby and a big one far away | reinforcement learning (Q-learning) | `attempt 1000 prize 10 steps 10` (last line) |
+| `10_compare.py` | Seven methods, one exam, and the same exam with every picture moved by one pixel | all of the above, plus random forest, gradient boosting and naive Bayes | `support vector machine 533 275` (first number: normal, second: moved) |
 
 These results come from Python 3.12, NumPy 1.26 and scikit-learn 1.10. With other versions a number can differ slightly.
 
 ## Now change them
 
-**Make the steps tiny.** In `3_adjust.py`, change `rate = 0.1` to `rate = 0.0001`. The machine still learns, but very slowly.
+**Make the steps tiny.** In `4_adjust.py`, change `rate = 0.1` to `rate = 0.0001`. The machine still learns, but very slowly.
 
-**Move the pictures by one pixel.** Add these lines at the end of `3_adjust.py`:
+**Move the pictures by one pixel.** Add these lines at the end of `4_adjust.py`:
 
 ```python
 moved = np.zeros((len(X_test), 8, 8))
@@ -44,7 +48,9 @@ guess = (moved.reshape(-1, 64) @ W.T + b).argmax(axis=1)
 print("moved by one pixel:", (guess == y_test).sum(), "of", len(y_test))
 ```
 
-**Take away the curiosity.** In `6_reward.py`, change the line that starts with `curious =` to `curious = 0`. See which prize it finds.
+**Take away the curiosity.** In `9_reward.py`, change the line that starts with `curious =` to `curious = 0`. See which prize it finds.
+
+**Keep fewer numbers.** In `8_pca.py`, add `5` to the list `[2, 3, 10, 20, 30]`. How many digits can the machine still read?
 
 ## The pictures
 
