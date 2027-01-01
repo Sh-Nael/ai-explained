@@ -6,6 +6,6 @@ The code from the video course **AI, Explained** on the YouTube channel [Tech wi
 |---|---|
 | 2 · How Machines Learn | [A02-how-machines-learn](A02-how-machines-learn) |
 
-Each folder has its own README with the steps to run the programs and the output to expect.
+Each folder has labs that run in your browser with Google Colab, without installing anything, and its own README with the steps to run the programs and the output to expect.
 
 The code is free to use, change and share ([MIT License](LICENSE)).

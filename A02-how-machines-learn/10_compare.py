@@ -4,7 +4,6 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.svm import SVC
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.ensemble import RandomForestClassifier, HistGradientBoostingClassifier
-from sklearn.naive_bayes import GaussianNB
 from data import X_train, X_test, y_train, y_test
 
 moved = np.zeros((len(X_test), 8, 8))
@@ -18,7 +17,6 @@ machines = {
     "decision tree": DecisionTreeClassifier(random_state=0),
     "random forest": RandomForestClassifier(300, random_state=0),
     "gradient boosting": HistGradientBoostingClassifier(random_state=0),
-    "naive bayes": GaussianNB(),
 }
 for name, machine in machines.items():
     machine.fit(X_train, y_train)

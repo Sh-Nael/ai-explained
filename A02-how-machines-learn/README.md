@@ -1,8 +1,19 @@
 # How Machines Learn
 
-Ten small programs from episode 2 of **AI, Explained**. They teach a machine to read handwritten digits in several ways, test it on pictures it has never seen, sort pictures without any labels, find a way through a maze by trying, and let seven methods take the same exam.
+Ten small programs from episode 2 of **AI, Explained**. They teach a machine to read handwritten digits in several ways, test it on pictures it has never seen, sort pictures without any labels, find a way through a maze by trying, and let six methods take the same exam.
 
-## Run them
+## Run them in your browser
+
+Nothing to install. You only need a Google account. Click, wait for the page, and press the play button next to a program:
+
+| | |
+|---|---|
+| **Part 1**, learning from examples (programs 1 to 6) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sh-Nael/ai-explained/blob/main/A02-how-machines-learn/lab_part_1.ipynb) |
+| **Part 2**, trust, and learning without answers (programs 7 to 10) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Sh-Nael/ai-explained/blob/main/A02-how-machines-learn/lab_part_2.ipynb) |
+
+Google Colab shows a warning that the notebook wasn't written by Google. That's normal for everything that's opened from GitHub.
+
+## Run them on your own computer
 
 You need [Python 3](https://www.python.org/downloads/). Download this folder, open a terminal in it, and install the two toolboxes:
 
@@ -31,7 +42,7 @@ On Linux and macOS the command may be `python3` instead of `python`. Keep all fi
 | `7_groups.py` | Finding groups without any labels | k-means | `finished after 17 steps` and the ten group sizes |
 | `8_pca.py` | Squeezing 64 numbers into a few | principal component analysis (PCA) | `10 numbers: keeps 74%, right: 526` |
 | `9_reward.py` | Learning by trying, with a small prize nearby and a big one far away | reinforcement learning (Q-learning) | `attempt 1000 prize 10 steps 10` (last line) |
-| `10_compare.py` | Seven methods, one exam, and the same exam with every picture moved by one pixel | all of the above, plus random forest, gradient boosting and naive Bayes | `support vector machine 533 275` (first number: normal, second: moved) |
+| `10_compare.py` | Six methods, one exam, and the same exam with every picture moved by one pixel | the methods from programs 3 to 6, plus random forest and gradient boosting | `support vector machine 533 275` (first number: normal, second: moved) |
 
 These results come from Python 3.12, NumPy 1.26 and scikit-learn 1.10. With other versions a number can differ slightly.
 
